@@ -1,23 +1,33 @@
-# Day 07 — Git Workflow
 
-**Status:** Documentation Pending
+# Day 07 — Git Engineering Workflow
 
-## Overview
+Practiced Git version control, branching, merging, and conflict resolution.
 
-## Objectives
+## Git Commands
 
-## Lab Environment
+```bash
+git status
+git add
+git commit
+git switch -c
+git merge
+git log --oneline
+```
 
-## Technical Concepts
+## Results
 
-## Implementation
+- Created and committed a `.gitignore` file.
+- Verified that Git ignored `testing.key`.
+- Created and merged a feature branch.
+- Reproduced and resolved a merge conflict.
+- Verified a clean working tree.
 
-## Security Controls
+## Evidence
 
-## Validation & Evidence
+![Git Workflow](evidence/Lab_day7.png)
 
-## Troubleshooting
+![Merge Conflict](evidence/Lab_day7_2.png)
 
-## Lessons Learned
+## Takeaway
 
-## References
+Learned how to manage Git branches and resolve merge conflicts while preserving changes.
