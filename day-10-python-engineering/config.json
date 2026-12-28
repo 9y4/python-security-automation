@@ -1,0 +1,6 @@
+{
+    "mfa_enabled": true,
+    "root_login": true,
+    "password_length": 12,
+    "logging_enabled": true
+}

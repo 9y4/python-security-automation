@@ -1,23 +1,15 @@
 # Day 10 — Python Engineering
 
-**Status:** Documentation Pending
+A Python script reads a simulated JSON configuration and checks four settings against a lab security baseline.
 
-## Overview
+```bash
+python3 config_checker.py
+```
 
-## Objectives
+## Results
 
-## Lab Environment
+Three of four checks passed (75%). Direct root login was enabled, so that check failed. The script handles missing files and invalid JSON.
 
-## Technical Concepts
+![Rendered program output showing three passing checks and one failing check](evidence/Lab_day10.png)
 
-## Implementation
-
-## Security Controls
-
-## Validation & Evidence
-
-## Troubleshooting
-
-## Lessons Learned
-
-## References
+The screenshot shows the lab run. The configuration is a training example.
