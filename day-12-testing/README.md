@@ -1,23 +1,23 @@
-# Day 12 — Testing
+# Day 12 — Python Testing
 
-**Status:** Documentation Pending
+Practiced unit testing a security alert function using Python's built-in unittest module.
 
-## Overview
+## Run
 
-## Objectives
+```bash
+python3 -m unittest -v
+```
 
-## Lab Environment
+## Results
 
-## Technical Concepts
+| Failed attempts | Expected alert |
+|---:|---|
+| 4 | No |
+| 5 | Yes |
+| 6 | Yes |
 
-## Implementation
+All three tests passed after restoring the alert threshold to 5. Changing it to 6 caused the boundary test to fail.
 
-## Security Controls
+## Evidence
 
-## Validation & Evidence
-
-## Troubleshooting
-
-## Lessons Learned
-
-## References
+![Three passing unit tests](evidence/Lab_day12.png)
